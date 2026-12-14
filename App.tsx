@@ -105,8 +105,8 @@ function trackUri(id: string) {
     typeof navigator !== "undefined" &&
     /Android/i.test(navigator.userAgent)
   ) {
-    // Android restores the scheme to form spotify:track:<id>.
-    return `intent:track:${id}#Intent;scheme=spotify;package=com.spotify.music;end`;
+    // Restrict the HTTPS App Link to Spotify, with no browser fallback.
+    return `intent://open.spotify.com/track/${id}#Intent;scheme=https;package=com.spotify.music;end`;
   }
   return "spotify:track:" + id;
 }
