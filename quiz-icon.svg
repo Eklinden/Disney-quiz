@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 360">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#181536"/><stop offset=".62" stop-color="#483374"/><stop offset="1" stop-color="#b35564"/></linearGradient>
+<linearGradient id="letter" x2="0" y2="1"><stop stop-color="#fffadf"/><stop offset="1" stop-color="#ffce71"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe89a"/><stop offset="1" stop-color="#ed7957"/></linearGradient>
+<clipPath id="cub"><path d="M110 67C72 79 65 -9 117 18L125 23Q154 2 181 27L188 29C210 16 215 61 193 72L185 91Q180 98 165 97Q182 125 171 150L170 217Q158 229 142 224L135 187L109 198L114 219L65 219L71 179L65 192L49 201L35 193L45 179L57 152L64 142Q71 134 99 118L114 91Z"/></clipPath>
+</defs>
+<rect width="360" height="360" fill="url(#sky)"/>
+<circle cx="180" cy="298" r="152" fill="url(#sun)"/>
+<g transform="translate(0 11)" fill="url(#letter)">
+        <path
+          transform="translate(95 89) rotate(-34)"
+          fill-rule="evenodd"
+          d="M0 -34C42 -34 43 23 12 30L22 43H3L-4 33C-43 29 -41 -34 0 -34ZM0 -19C-20 -19 -20 18 0 18C20 18 20 -19 0 -19Z"
+        />
+        <path
+          transform="translate(161 63) rotate(-9)"
+          d="M-27 -32H-10V5C-10 21 10 21 10 5V-32H27V5C27 42 -27 42 -27 5Z"
+        />
+        <path transform="translate(212 65) rotate(13)" d="M-9 -32H9V32H-9Z" />
+        <path
+          transform="translate(264 88) rotate(34)"
+          d="M-25 -32H25V-19L-5 17H25V32H-26V19L4 -17H-25Z"
+        />
+      </g>
+<path fill="#ffe59a" d="M47 161Q50 181 66 184Q50 187 47 207Q44 187 28 184Q44 181 47 161ZM312 153Q315 168 326 171Q315 174 312 189Q309 174 298 171Q309 168 312 153Z"/>
+<g transform="translate(-79 117) scale(1.81)"><image width="239" height="265" clip-path="url(#cub)" xlink:href="assets/simba.png"/></g>
+</svg>

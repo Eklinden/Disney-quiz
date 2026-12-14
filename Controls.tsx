@@ -3,7 +3,7 @@ import { Platform, Pressable, StyleSheet as S, Text } from "react-native";
 import * as H from "expo-haptics";
 export const gold = "#ffdc91",
   white = "#fff8ee",
-  muted = "#cbc5e1";
+  muted = "#e1dcee";
 export const styles = S.create({
   page: {
     flexGrow: 1,
@@ -39,9 +39,9 @@ export const styles = S.create({
   panel: {
     padding: 22,
     gap: 14,
-    backgroundColor: "#ffffff0d",
+    backgroundColor: "#17142e73",
     borderWidth: 1,
-    borderColor: "#ffffff20",
+    borderColor: "#ece4ff38",
     borderRadius: 30,
   },
   bar: {
@@ -55,6 +55,9 @@ export const styles = S.create({
     borderRadius: 21,
     alignItems: "center",
     backgroundColor: gold,
+    borderTopWidth: 1,
+    borderTopColor: "#fff1c8",
+    boxShadow: "0 6px 20px rgba(11, 7, 29, 0.22)",
   },
   secondary: {
     backgroundColor: "#ffffff0e",

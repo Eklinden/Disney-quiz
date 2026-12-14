@@ -1,3 +1,4 @@
+import { Cast, MoviePortrait } from "./Cast";
 import CardCamera from "./CardCamera";
 import Svg, { Path, Circle } from "react-native-svg";
 import React, { useEffect, useRef, useState } from "react";
@@ -15,7 +16,7 @@ import {
   View,
 } from "react-native";
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
-import { LinearGradient } from "expo-linear-gradient";
+import { Backdrop } from "./Backdrop";
 import { StatusBar } from "expo-status-bar";
 import * as H from "expo-haptics";
 import songs from "./songs.json";
@@ -58,47 +59,6 @@ function Star() {
         <Circle cx={71} cy={52} r={4} fill="#fc9167" />
       </Svg>
     </Animated.View>
-  );
-}
-function Fox() {
-  const bob = useRef(new Animated.Value(0)).current;
-  useEffect(() => {
-    const loop = Animated.loop(
-      Animated.sequence(
-        [0, -7].reverse().map((toValue) =>
-          Animated.timing(bob, {
-            toValue,
-            duration: 1900,
-            useNativeDriver: Platform.OS !== "web",
-          }),
-        ),
-      ),
-    );
-    let alive = true;
-    function update(reduce: boolean) {
-      if (alive) {
-        if (reduce) loop.stop();
-        else loop.start();
-      }
-    }
-    AccessibilityInfo.isReduceMotionEnabled().then(update);
-    const sub = AccessibilityInfo.addEventListener(
-      "reduceMotionChanged",
-      update,
-    );
-    return () => {
-      alive = false;
-      sub.remove();
-      loop.stop();
-    };
-  }, []);
-  return (
-    <Animated.Image
-      accessible={false}
-      resizeMode="contain"
-      source={require("./assets/fox.png")}
-      style={{ width: "100%", height: 195, transform: [{ translateY: bob }] }}
-    />
   );
 }
 function Scanner({ pick }: { pick: (i: number) => void }) {
@@ -152,14 +112,17 @@ const webTrackLink = (id: string) =>
 // Keep the round on this history entry if the browser opens Spotify in this tab.
 function returningRound() {
   if (Platform.OS !== "web") return -1;
-  return songs.findIndex(song => song.id === window.history.state?.quizTrack);
+  return songs.findIndex((song) => song.id === window.history.state?.quizTrack);
 }
 
 async function openTrack(id: string) {
   if (Platform.OS === "web") {
     try {
       if (!iosWeb) {
-        window.history.replaceState({ ...window.history.state, quizTrack: id }, "");
+        window.history.replaceState(
+          { ...window.history.state, quizTrack: id },
+          "",
+        );
       }
       window.location.assign(webTrackLink(id));
     } catch {
@@ -230,10 +193,8 @@ function Countdown({ finish }: { finish: (open: boolean) => void }) {
       onRequestClose={() => stop(false)}
       statusBarTranslucent
     >
-      <LinearGradient
-        colors={["#512977", "#30205b", "#100e25"]}
-        style={{ flex: 1, justifyContent: "center", padding: 32, gap: 24 }}
-      >
+      <View style={{ flex: 1, justifyContent: "center", padding: 32, gap: 24 }}>
+        <Backdrop />
         {Array.from({ length: 24 }, (_, i) => (
           <Animated.Text
             key={i}
@@ -282,7 +243,7 @@ function Countdown({ finish }: { finish: (open: boolean) => void }) {
           tryck på Spela i Spotify.
         </Text>
         <Button soft label="Avbryt" run={() => stop(false)} />
-      </LinearGradient>
+      </View>
     </Modal>
   );
 }
@@ -290,12 +251,15 @@ function Player({ index, scan }: { index: number; scan: () => void }) {
   const song = songs[index];
   const [answer, reveal] = useState(false);
   const [count, show] = useState(() => returningRound() !== index);
-  useEffect(() => () => {
-    if (Platform.OS === "web" && window.history.state?.quizTrack) {
-      const { quizTrack, ...rest } = window.history.state;
-      window.history.replaceState(rest, "");
-    }
-  }, []);
+  useEffect(
+    () => () => {
+      if (Platform.OS === "web" && window.history.state?.quizTrack) {
+        const { quizTrack, ...rest } = window.history.state;
+        window.history.replaceState(rest, "");
+      }
+    },
+    [],
+  );
   return (
     <>
       <View style={T.panel}>
@@ -304,7 +268,7 @@ function Player({ index, scan }: { index: number; scan: () => void }) {
         </Text>
         {answer ? (
           <>
-            <Star />
+            <MoviePortrait movie={song.movie} fallback={<Star />} />
             <Text style={[T.title, { fontSize: 62, color: gold }]}>
               {song.year}
             </Text>
@@ -363,12 +327,13 @@ export default function App() {
   const [index, setIndex] = useState(returningRound);
   return (
     <SafeAreaProvider>
-      <LinearGradient
-        colors={["#30235b", "#191634", "#100f23"]}
-        style={{ flex: 1 }}
-      >
+      <View style={{ flex: 1 }}>
+        <Backdrop home={index === -1} />
         <StatusBar style="light" />
-        <SafeAreaView style={{ flex: 1 }}>
+        <SafeAreaView
+          edges={index === -1 ? ["top"] : undefined}
+          style={{ flex: 1 }}
+        >
           <View
             style={[
               T.row,
@@ -381,7 +346,9 @@ export default function App() {
             ]}
           >
             {index === -1 ? (
-              <Text style={T.tag}>✦ DISNEYMAGI</Text>
+              <Text style={[T.tag, { flex: 1, letterSpacing: 4 }]}>
+                DISNEYMAGI
+              </Text>
             ) : (
               <Pressable
                 accessibilityRole="button"
@@ -415,17 +382,29 @@ export default function App() {
               </Pressable>
             )}
           </View>
-          <ScrollView key={index} contentContainerStyle={T.page}>
+          <ScrollView
+            key={index}
+            contentContainerStyle={[
+              T.page,
+              index === -1 && {
+                paddingBottom: 0,
+                paddingHorizontal: 0,
+                maxWidth: "100%",
+              },
+            ]}
+          >
             {index === -1 ? (
               <>
-                <Fox />
-                <Text style={T.title}>Musikens magi</Text>
-                <Text style={T.copy}>
-                  Lyssna och gissa premiäråret tillsammans.
-                </Text>
-                <View style={T.panel}>
-                  <Button label="Skanna ett kort" run={() => setIndex(-2)} />
+                <View style={T.page}>
+                  <Text style={T.title}>Musikens magi</Text>
+                  <Text style={T.copy}>
+                    Lyssna och gissa premiäråret tillsammans.
+                  </Text>
+                  <View style={{ marginTop: 12 }}>
+                    <Button label="Skanna ett kort" run={() => setIndex(-2)} />
+                  </View>
                 </View>
+                <Cast />
               </>
             ) : index === -2 ? (
               <>
@@ -437,7 +416,7 @@ export default function App() {
             )}
           </ScrollView>
         </SafeAreaView>
-      </LinearGradient>
+      </View>
     </SafeAreaProvider>
   );
 }

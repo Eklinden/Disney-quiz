@@ -5,7 +5,7 @@ const html = fs.readFileSync("index.html", "utf8")
   .replace('lang="en"', 'lang="sv"')
   .replace("</head>", `  <link rel="manifest" href="./manifest.webmanifest">
     <link rel="icon" href="./icon-192.png">
-    <link rel="apple-touch-icon" href="./icon-180.png">
+    <link rel="apple-touch-icon" href="./quiz-180.png">
     <meta name="theme-color" content="#191634">
     <script>
       if ("serviceWorker" in navigator) {
