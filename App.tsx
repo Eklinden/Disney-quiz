@@ -139,11 +139,19 @@ function Scanner({ pick }: { pick: (i: number) => void }) {
     </>
   );
 }
+const trackUrl = (id: string) => "https://open.spotify.com/track/" + id;
+
+// Keep the round on this history entry if the browser opens Spotify in this tab.
+function returningRound() {
+  if (Platform.OS !== "web") return -1;
+  return songs.findIndex(song => song.id === window.history.state?.quizTrack);
+}
+
 async function openTrack(id: string) {
   if (Platform.OS === "web") {
-    // Browsers may silently block a delayed app launch. Keep the quiz open.
     try {
-      window.location.assign("spotify:track:" + id);
+      window.history.replaceState({ ...window.history.state, quizTrack: id }, "");
+      window.location.assign(trackUrl(id));
     } catch {
       /* use the link below */
     }
@@ -153,7 +161,7 @@ async function openTrack(id: string) {
     await Linking.openURL("spotify:track:" + id);
   } catch {
     try {
-      await Linking.openURL("https://open.spotify.com/track/" + id);
+      await Linking.openURL(trackUrl(id));
     } catch {
       Alert.alert("Kunde inte öppna Spotify");
     }
@@ -260,8 +268,8 @@ function Countdown({ finish }: { finish: (open: boolean) => void }) {
         </Animated.View>
         <Text style={T.title}>Vänd på mobilen!</Text>
         <Text style={T.copy}>
-          Lägg skärmen nedåt så att ingen ser titeln. Spotify öppnas när
-          nedräkningen är klar.
+          Lägg skärmen nedåt så att ingen ser titeln. Om Spotify inte öppnas,
+          tryck på Spela i Spotify.
         </Text>
         <Button soft label="Avbryt" run={() => stop(false)} />
       </LinearGradient>
@@ -271,7 +279,13 @@ function Countdown({ finish }: { finish: (open: boolean) => void }) {
 function Player({ index, scan }: { index: number; scan: () => void }) {
   const song = songs[index];
   const [answer, reveal] = useState(false);
-  const [count, show] = useState(true);
+  const [count, show] = useState(() => returningRound() !== index);
+  useEffect(() => () => {
+    if (Platform.OS === "web" && window.history.state?.quizTrack) {
+      const { quizTrack, ...rest } = window.history.state;
+      window.history.replaceState(rest, "");
+    }
+  }, []);
   return (
     <>
       <View style={T.panel}>
@@ -298,7 +312,7 @@ function Player({ index, scan }: { index: number; scan: () => void }) {
         {!count &&
           (Platform.OS === "web" ? (
             <a
-              href={"https://open.spotify.com/track/" + song.id}
+              href={trackUrl(song.id)}
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -336,7 +350,7 @@ function Player({ index, scan }: { index: number; scan: () => void }) {
   );
 }
 export default function App() {
-  const [index, setIndex] = useState(-1);
+  const [index, setIndex] = useState(returningRound);
   return (
     <SafeAreaProvider>
       <LinearGradient
