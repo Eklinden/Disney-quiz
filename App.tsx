@@ -99,17 +99,9 @@ function Scanner({ pick }: { pick: (i: number) => void }) {
     </>
   );
 }
-const trackUrl = (id: string) => "https://open.spotify.com/track/" + id;
-// iPadOS can report a desktop Mac user agent. Keep Android's working HTTPS links.
-const iosWeb =
-  Platform.OS === "web" &&
-  typeof navigator !== "undefined" &&
-  (/iPhone|iPad|iPod/.test(navigator.userAgent) ||
-    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
-const webTrackLink = (id: string) =>
-  iosWeb ? "spotify:track:" + id : trackUrl(id);
+const trackUri = (id: string) => "spotify:track:" + id;
 
-// Keep the round on this history entry if the browser opens Spotify in this tab.
+// Restore the round if the browser reloads after switching apps.
 function returningRound() {
   if (Platform.OS !== "web") return -1;
   return songs.findIndex((song) => song.id === window.history.state?.quizTrack);
@@ -118,26 +110,24 @@ function returningRound() {
 async function openTrack(id: string) {
   if (Platform.OS === "web") {
     try {
-      if (!iosWeb) {
-        window.history.replaceState(
-          { ...window.history.state, quizTrack: id },
-          "",
-        );
-      }
-      window.location.assign(webTrackLink(id));
+      window.history.replaceState(
+        { ...window.history.state, quizTrack: id },
+        "",
+      );
     } catch {
-      /* use the link below */
+      // History may be unavailable. Still try opening Spotify.
+    }
+    try {
+      window.location.assign(trackUri(id));
+    } catch {
+      // The manual link allows a user-initiated retry.
     }
     return;
   }
   try {
-    await Linking.openURL("spotify:track:" + id);
+    await Linking.openURL(trackUri(id));
   } catch {
-    try {
-      await Linking.openURL(trackUrl(id));
-    } catch {
-      Alert.alert("Kunde inte öppna Spotify");
-    }
+    Alert.alert("Kunde inte öppna Spotify", "Kontrollera att Spotify-appen är installerad.");
   }
 }
 function Countdown({ finish }: { finish: (open: boolean) => void }) {
@@ -286,9 +276,7 @@ function Player({ index, scan }: { index: number; scan: () => void }) {
         {!count &&
           (Platform.OS === "web" ? (
             <a
-              href={webTrackLink(song.id)}
-              target={iosWeb ? "_self" : "_blank"}
-              rel="noopener noreferrer"
+              href={trackUri(song.id)}
               style={{
                 backgroundColor: gold,
                 color: "#271839",

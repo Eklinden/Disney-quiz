@@ -15,7 +15,7 @@ Arbetsflödet hämtar sökvägen från GitHub Pages och publicerar endast dist-w
 Kör `npm run build:web` för en statisk webbplats i domänens rot. För en undermapp anger du PAGES_BASE_PATH, exempelvis /Disneymagi, före bygget. Kontrollera typer med `npx tsc --noEmit`.
 
 ## Spela
-Skanna ett kort och vänd ned skärmen under nedräkningen. Efter tre sekunder försöker spelet öppna låten i Spotify. Avbryt stoppar försöket. Om inget händer väljer du Spela i Spotify. Du kan behöva starta uppspelningen i Spotify. Gå tillbaka till spelet och välj Visa facit.
+Spotify-appen måste vara installerad. Skanna ett kort och vänd ned skärmen under nedräkningen. Efter tre sekunder försöker spelet öppna låten i Spotify. Avbryt stoppar försöket. Om inget händer väljer du Spela i Spotify. Du kan behöva starta uppspelningen i Spotify. Gå tillbaka till spelet och välj Visa facit.
 
 ## Mobilapp
 Starta Expo.cmd startar Expo Go. Anslut telefon och dator till samma wifi. Skanna utvecklingsserverns QR-kod med Expo Go på Android eller kameran på iPhone. Stoppa servern med Ctrl+C.
