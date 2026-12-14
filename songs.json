@@ -1,0 +1,794 @@
+[
+  {
+    "id": "1XS335DcjWVU2hPsG826Wb",
+    "title": "Thomas O'Malleys Sång",
+    "artist": "Per Myrberg",
+    "year": "1970",
+    "movie": "Aristocats",
+    "preview": "https://p.scdn.co/mp3-preview/d183d133217d0a66f8acfa154b24ca3eee41099d"
+  },
+  {
+    "id": "00mVmxGH6QL1AJLuDFGfMy",
+    "title": "Alla Snubbar Vill Ju Vara Katt",
+    "artist": "Per Myrberg, Leppe Sundevall, Margareta Sjödin",
+    "year": "1970",
+    "movie": "Aristocats",
+    "preview": "https://p.scdn.co/mp3-preview/43ee7cb7033c99690a780de84255c6d8f08f7bb9"
+  },
+  {
+    "id": "5kWZ3t3Ht51mZWJPJ2hWsi",
+    "title": "Zero Till Hero",
+    "artist": "Gladys Del Pilar, Sharon Dyall, Anki Albertsson, Sussie Eriksson, Vivian Cardinal",
+    "year": "1997",
+    "movie": "Herkules",
+    "preview": "https://p.scdn.co/mp3-preview/2302cbc308277ee44473cb6ca7aba125bff57708"
+  },
+  {
+    "id": "69VWJxQYcXqkjz1gPuENyR",
+    "title": "Jag är din bäste vän",
+    "artist": "Mikael Roupé",
+    "year": "1995",
+    "movie": "Toy Story",
+    "preview": "https://p.scdn.co/mp3-preview/841cd397c12fbb7ed0ffdcc052224cf9cfb79f13"
+  },
+  {
+    "id": "32pKvf7SY4fqlqeByK3uDt",
+    "title": "Nu När Jag Ser Dig",
+    "artist": "Molly Sandén, Måns Zelmerlöw",
+    "year": "2010",
+    "movie": "Trassel",
+    "preview": "https://p.scdn.co/mp3-preview/8ed2ae8e463fffb36499673218658cfd4dce2125"
+  },
+  {
+    "id": "3aHoA5g6LOm5IJUEHVhCuc",
+    "title": "Du finns inom mig",
+    "artist": "Pelle Ankarberg, Lena Endre",
+    "year": "1999",
+    "movie": "Tarzan",
+    "preview": "https://p.scdn.co/mp3-preview/3f40d3c064c018de67fcadde43a07c9fa87a40d7"
+  },
+  {
+    "id": "7M3mxbaVU58xRn51w03wXf",
+    "title": "Det Svänger I Lägret",
+    "artist": "Heike Makatsch",
+    "year": "1999",
+    "movie": "Tarzan",
+    "preview": "https://p.scdn.co/mp3-preview/e70f4862d494abbdc9fb3e374d5ba2ccdcc5ca7f"
+  },
+  {
+    "id": "6gcqfBm1lhTRLCQze6KQHz",
+    "title": "Såna Som Jag",
+    "artist": "Pelle Ankarberg",
+    "year": "1999",
+    "movie": "Tarzan",
+    "preview": "https://p.scdn.co/mp3-preview/54847b7fcfead0a7557c92ad9e001c01bc977a86"
+  },
+  {
+    "id": "18R7YEoh04qBms63pcgYuG",
+    "title": "Man är väl infödd",
+    "artist": "Jan Johansen, Gladys Del Pilar, Peter Wanngren, Anders Öjebo, Sofia Caiman",
+    "year": "1988",
+    "movie": "Oliver och gänget",
+    "preview": "https://p.scdn.co/mp3-preview/be2346dc662b72e10d53b650b5fb64780e3e9d31"
+  },
+  {
+    "id": "0Fem0J6XtJIAAqsUOznMmQ",
+    "title": "När börjar livet",
+    "artist": "Molly Sandén",
+    "year": "2010",
+    "movie": "Trassel",
+    "preview": "https://p.scdn.co/mp3-preview/bf2df27dd4f05f5ab1f123a233168f658c7208b5"
+  },
+  {
+    "id": "1G0A6eEDJJJifevwdA4bLW",
+    "title": "Är på väg",
+    "artist": "Björn Skifs, Robin Bivefors",
+    "year": "2003",
+    "movie": "Björnbröder",
+    "preview": "https://p.scdn.co/mp3-preview/ec30d78275bf26e4b02d7e2a6cdf412d6925f491"
+  },
+  {
+    "id": "2JiJcusPDpxAegfaSqVxJW",
+    "title": "Vi finns på samma jord",
+    "artist": "Pelle Ankarberg",
+    "year": "1999",
+    "movie": "Tarzan",
+    "preview": "https://p.scdn.co/mp3-preview/fb06177b6f0cecba13bd100243fbfa55151fd33e"
+  },
+  {
+    "id": "1o4CgqI0OTxjhY11mSl6jG",
+    "title": "Var med",
+    "artist": "Björn Skifs, Tobias Lundgren, Joakim Sanden, Pelle Ankarberg, Carl Utbult",
+    "year": "2003",
+    "movie": "Björnbröder",
+    "preview": "https://p.scdn.co/mp3-preview/15abbb9e65720a02767b8d47ee64d86f9c29401b"
+  },
+  {
+    "id": "48mR2HP6POWBM0FGErTZUd",
+    "title": "Människa",
+    "artist": "Pelle Ankarberg",
+    "year": "1999",
+    "movie": "Tarzan",
+    "preview": "https://p.scdn.co/mp3-preview/b2212e33aa38436ef774420c82056bc8fb490227"
+  },
+  {
+    "id": "1SNl6fKe6kYrpU3x7JEbow",
+    "title": "Snart är det jag som är kung",
+    "artist": "Johan Halldén, Mariam Walentin, Anders Aldgård",
+    "year": "1994",
+    "movie": "Lejonkungen",
+    "preview": "https://p.scdn.co/mp3-preview/b5bcb3311fdbaee1cb7a79ac89813a56c7e8baef"
+  },
+  {
+    "id": "2GUFGAsD35p1fEFo3g1RRr",
+    "title": "Hakuna Matata",
+    "artist": "Johan Halldén, Jan Rippe, Peter Ragmar, Frank Adahl",
+    "year": "1994",
+    "movie": "Lejonkungen",
+    "preview": "https://p.scdn.co/mp3-preview/c9f7a9b4995d34e7ebc255c0ba11066443383048"
+  },
+  {
+    "id": "6CWp7j6Li7ZPWZOx75cIgN",
+    "title": "Prins Ali",
+    "artist": "Dan Ekborg",
+    "year": "1992",
+    "movie": "Aladdin",
+    "preview": "https://p.scdn.co/mp3-preview/5a553a264ce4bd82ae2bdc3c8f70a64f850c42b6"
+  },
+  {
+    "id": "0YqC191w9dpP2G1BIFPnsw",
+    "title": "Ett steg före",
+    "artist": "Peter Jöback, Kör - Aladdin",
+    "year": "1992",
+    "movie": "Aladdin",
+    "preview": "https://p.scdn.co/mp3-preview/4e80429366c23d6cc23114840b3505d13aca5be8"
+  },
+  {
+    "id": "7CaigTD1iFOPQM1k3scr8x",
+    "title": "Hjärtat Slår Upp Sin Dörr",
+    "artist": "Erik Segerstedt, Mimmi Sandén",
+    "year": "2013",
+    "movie": "Frost",
+    "preview": "https://p.scdn.co/mp3-preview/7390da68bd07306d3364821952c364c909146fe8"
+  },
+  {
+    "id": "1Teo1zUru90rhX0RJVFUvF",
+    "title": "Var nöjd med allt som livet ger",
+    "artist": "Rolf Bengtson, Stefan Feierbach",
+    "year": "1967",
+    "movie": "Djungelboken",
+    "preview": "https://p.scdn.co/mp3-preview/44c371c243b48a3491db79457228c7e34ff66793"
+  },
+  {
+    "id": "7hvWFe4F6fbyjbEFCmSBIm",
+    "title": "I2I",
+    "artist": "Tevin Campbell, Rosie Gaines",
+    "year": "1995",
+    "movie": "Janne Långben – The Movie",
+    "preview": "https://p.scdn.co/mp3-preview/0d1854ed15fe4c3261440b5993a52e4fb8b35d81"
+  },
+  {
+    "id": "5TiOMo7ExhD7FHw6mk2kqK",
+    "title": "En värld full av liv",
+    "artist": "Meta Roos, Lebo M.",
+    "year": "1994",
+    "movie": "Lejonkungen",
+    "preview": "https://p.scdn.co/mp3-preview/4dcc540c66eac2279341e2028ba816896b09acd4"
+  },
+  {
+    "id": "08A1zIYGOYovFas4Fbpdi7",
+    "title": "Det ska nog bli män av er nu",
+    "artist": "Göran Rudbo, Ulf Larsson, Hasse Andersson, Andreas Nilsson, Daniel \"Papa Dee\" Wahlgren, Divina Sarkany",
+    "year": "1998",
+    "movie": "Mulan",
+    "preview": "https://p.scdn.co/mp3-preview/ee5b85efb5bdf443b95bae56e085c5628e2f92af"
+  },
+  {
+    "id": "3H26wzLmX5H6RgrdicDRHD",
+    "title": "En Tjej Att Kämpa För",
+    "artist": "Hasse Andersson, Andreas Nilsson, Divina Sarkany, Ulf Larsson, Bo Maniette, Göran Rudbo",
+    "year": "1998",
+    "movie": "Mulan",
+    "preview": "https://p.scdn.co/mp3-preview/6756c231df672a97d71ae3b412a9b2cea9bd8146"
+  },
+  {
+    "id": "7edBcmsc94zpTRiJg27FAs",
+    "title": "Jag finns kvar",
+    "artist": "Jimmy Jansson från Poets",
+    "year": "2002",
+    "movie": "Skattkammarplaneten",
+    "preview": "https://p.scdn.co/mp3-preview/d4b8b79e89843608589908518b471dde52891776"
+  },
+  {
+    "id": "2jPZyCkN5cmmCyoUdEE2mM",
+    "title": "Blomma sprid din glöd",
+    "artist": "Charlott Strandberg, Molly Sandén, Saga Sjöberg",
+    "year": "2010",
+    "movie": "Trassel",
+    "preview": "https://p.scdn.co/mp3-preview/a4482ce1fef2301b74e2a7cd60d54127984dce1c"
+  },
+  {
+    "id": "7szGhvnQTYoD17qlewITyP",
+    "title": "Mitt sista hopp",
+    "artist": "Peter Harryson",
+    "year": "1997",
+    "movie": "Herkules",
+    "preview": "https://p.scdn.co/mp3-preview/b530a53b28c09f0450e52a9ce8a6432c824047c9"
+  },
+  {
+    "id": "4LFWTMP2JbdL6pq4yxqAWb",
+    "title": "Jag Vill Ju Va Som Du",
+    "artist": "Leppe Sundevall, Rolf Bengtson, Stefan Feierbach",
+    "year": "1967",
+    "movie": "Djungelboken",
+    "preview": "https://p.scdn.co/mp3-preview/04345c8f51fea817cc9d10f8a57d1946414c6b44"
+  },
+  {
+    "id": "5ndV6rlU0LqeJT7PWEYAV1",
+    "title": "We Know The Way",
+    "artist": "Opetaia Foa'i, Lin-Manuel Miranda, Disney",
+    "year": "2016",
+    "movie": "Vaiana",
+    "preview": "https://p.scdn.co/mp3-preview/5bc6da5cff88304d13f206a17a742a8a7d5bdaf3"
+  },
+  {
+    "id": "7yB6bfVHK31o5gLijOlXnj",
+    "title": "Nästan där",
+    "artist": "Pauline",
+    "year": "2009",
+    "movie": "Prinsessan och grodan",
+    "preview": "https://p.scdn.co/mp3-preview/69329bfcec80c957e3570c2b4b71737bcdd4eaec"
+  },
+  {
+    "id": "42nVTUF3G9K5Yb7skepMms",
+    "title": "Med andra sidan har jag kontakt",
+    "artist": "Fred Johanson, Cyndee Peters, Vivian Cardinal, Jessica Folcker, Gladys Del Pilar, Sharon Dyall, Consuelo del Pilar, Laila Adèle, Rennie Mirro, Karl Dyall",
+    "year": "2009",
+    "movie": "Prinsessan och grodan",
+    "preview": "https://p.scdn.co/mp3-preview/81bc4a70fa71e24d20d5fb88b96e5c5cd67d71c3"
+  },
+  {
+    "id": "7gdOcIUeaoiOdXxBLnNhs1",
+    "title": "En helt ny värld",
+    "artist": "Myrra Malmberg, Peter Jöback",
+    "year": "1992",
+    "movie": "Aladdin",
+    "preview": "https://p.scdn.co/mp3-preview/c37e129bf78d847964e93ee8d8a870014107ad0f"
+  },
+  {
+    "id": "2eqgFt7ORkvCOXxxpo72gC",
+    "title": "Klart För Start",
+    "artist": "Shirley Clamp",
+    "year": "2005",
+    "movie": "Lilla Kycklingen",
+    "preview": "https://p.scdn.co/mp3-preview/fc7b6fd75dd295d4b8407ec50bc1f1954bae1f91"
+  },
+  {
+    "id": "5vJZ0eJliJrN6euw1jY30k",
+    "title": "Fri som fågeln",
+    "artist": "Hanna Hedlund, Sanna Martin",
+    "year": "2012",
+    "movie": "Modig",
+    "preview": "https://p.scdn.co/mp3-preview/176e7bb083e328acfdf0ec210d86629c039c20a7"
+  },
+  {
+    "id": "4t8JKz4JV91CEaIIdKd8oc",
+    "title": "Havet är djupt",
+    "artist": "Per Myrberg",
+    "year": "1989",
+    "movie": "Den lilla sjöjungfrun",
+    "preview": "https://p.scdn.co/mp3-preview/b38f8b88eaf4743056bd9db88d01d9dbc118c2a0"
+  },
+  {
+    "id": "6gE0q0xMXji0UYppAxja9D",
+    "title": "Hakuna Matata",
+    "artist": "Anders Öjebo, Bo Maniette",
+    "year": "1995",
+    "movie": "Timon & Pumbaa",
+    "preview": "https://p.scdn.co/mp3-preview/44a3ec4d68a0c5d497020087a217c2d708143937"
+  },
+  {
+    "id": "1D0Ix3GZgkA4wNpHCxmNzH",
+    "title": "En liten miss",
+    "artist": "Tommy Nilsson",
+    "year": "2005",
+    "movie": "Lilla Kycklingen",
+    "preview": "https://p.scdn.co/mp3-preview/49807721b2a1f46dc91ec409fa40cec89191e432"
+  },
+  {
+    "id": "49hQxOE9BaPw6OeklwIg3u",
+    "title": "Färger i en vind",
+    "artist": "Heléne Lundström",
+    "year": "1995",
+    "movie": "Pocahontas",
+    "preview": "https://p.scdn.co/mp3-preview/be1dc825e797a1b1c5f020e0e887ad0177daeead"
+  },
+  {
+    "id": "0QKKOP5M6kUW8rLd6SBbXn",
+    "title": "When You Wish Upon a Star",
+    "artist": "Cliff Edwards, Disney Studio Chorus",
+    "year": "1940",
+    "movie": "Pinocchio",
+    "preview": "https://p.scdn.co/mp3-preview/2717e5837e091dd5b997ad430420334f25989dd0"
+  },
+  {
+    "id": "38SueFAjT6jtFneyoQamYi",
+    "title": "Spirit",
+    "artist": "Beyoncé",
+    "year": "2019",
+    "movie": "Lejonkungen",
+    "preview": "https://p.scdn.co/mp3-preview/71bc80fea812eb2d42907587c2888461336d2c37"
+  },
+  {
+    "id": "4nayfcJxLnAJpeAQ7HldmB",
+    "title": "En värld full av liv",
+    "artist": "Meta Roos, Lebo M.",
+    "year": "1994",
+    "movie": "Lejonkungen",
+    "preview": "https://p.scdn.co/mp3-preview/8c68caeaa5fc921ff41eee43ca2a4256f3698f1f"
+  },
+  {
+    "id": "2vofTxAvppDkV8LxSz7BBK",
+    "title": "Musiklektionen",
+    "artist": "Margareta Sjödin, Åsa Wisborg, Mats Åhlfeldt, Bobo Håkansson",
+    "year": "1970",
+    "movie": "Aristocats",
+    "preview": "https://p.scdn.co/mp3-preview/591434f275aeb213bab7fe77c5fcc49e5481cc6f"
+  },
+  {
+    "id": "4zxnfNTuHdaBdTlB60nJdi",
+    "title": "En Vän Som Jag",
+    "artist": "Dan Ekborg",
+    "year": "1992",
+    "movie": "Aladdin",
+    "preview": "https://p.scdn.co/mp3-preview/a9d07572d5206ece4bc4b328fca4817d3ceabb64"
+  },
+  {
+    "id": "62nlYCkDANDGEvM6FyuDlv",
+    "title": "Snart är det jag som är kung",
+    "artist": "Johan Halldén, Mariam Walentin, Anders Aldgård",
+    "year": "1994",
+    "movie": "Lejonkungen",
+    "preview": "https://p.scdn.co/mp3-preview/7b00cb51291823537be8c0b219e9ef79890f3734"
+  },
+  {
+    "id": "2O7V0ZJygA5ctneyl2nl4k",
+    "title": "Är på väg",
+    "artist": "Björn Skifs, Robin Bivefors",
+    "year": "2003",
+    "movie": "Björnbröder",
+    "preview": "https://p.scdn.co/mp3-preview/3c0beec4ca007863608867160094597fc41e2c06"
+  },
+  {
+    "id": "4Wy4bl69i4QqBVLKkWnq2U",
+    "title": "Ett Hjärtligt Vardagsdags-grattis",
+    "artist": "Tomas Oredsson, Hasse Andersson",
+    "year": "1951",
+    "movie": "Alice i Underlandet",
+    "preview": "https://p.scdn.co/mp3-preview/45f5bea9051e2ec2abc2ab78527543df564c499a"
+  },
+  {
+    "id": "7GjqFlCZxP1WOEH2wQXbTT",
+    "title": "Följa John",
+    "artist": "Samuel Elers-Svensson, Jimmy Björndahl, Robert Andersson",
+    "year": "1953",
+    "movie": "Peter Pan",
+    "preview": "https://p.scdn.co/mp3-preview/5b6cf47f947fa4eed7423301189c0c6a3df10d37"
+  },
+  {
+    "id": "0CpglH9Cf7LBmh4Gucr84A",
+    "title": "Var med",
+    "artist": "Björn Skifs, Tobias Lundgren, Joakim Sanden, Pelle Ankarberg, Carl Utbult",
+    "year": "2003",
+    "movie": "Björnbröder",
+    "preview": "https://p.scdn.co/mp3-preview/834da91946cf8356d0791478e2d77c2c7233089f"
+  },
+  {
+    "id": "60C7TAE9imX5FpJzAU77pC",
+    "title": "Flyg i Väg",
+    "artist": "Öjebokören",
+    "year": "1953",
+    "movie": "Peter Pan",
+    "preview": "https://p.scdn.co/mp3-preview/25f553fa6c0a53f0a5bc40f5f2e8fb0bfdb0165e"
+  },
+  {
+    "id": "6OGTLeuv8mhkJxbDU5vzjz",
+    "title": "Bella Notte",
+    "artist": "Loa Falkman, Sven Erik Vikström",
+    "year": "1955",
+    "movie": "Lady och Lufsen",
+    "preview": "https://p.scdn.co/mp3-preview/50125c460268d6207bc1451a279ae558ddf8ca25"
+  },
+  {
+    "id": "0xz3M1bDFV6Cnthj45AWlB",
+    "title": "Ett Svart Litet Regnmolm",
+    "artist": "Olli Markenros, Ulf Bergstrand",
+    "year": "1966",
+    "movie": "Nalle Puh på honungsjakt",
+    "preview": "https://p.scdn.co/mp3-preview/c9edeb86dce0478d1f63e24a2b3b20f8e0304391"
+  },
+  {
+    "id": "7nuF7g2hulKScdRIsCgqUB",
+    "title": "Jag Vill Ju Va Som Du",
+    "artist": "Leppe Sundevall, Rolf Bengtson, Stefan Feierbach",
+    "year": "1967",
+    "movie": "Djungelboken",
+    "preview": "https://p.scdn.co/mp3-preview/a7986dfd73edd45c80d184e09245c79fe188f274"
+  },
+  {
+    "id": "7vhVJFEPUwOHKn7HTS7Q5q",
+    "title": "Var nöjd med allt som livet ger",
+    "artist": "Rolf Bengtson, Stefan Feierbach",
+    "year": "1967",
+    "movie": "Djungelboken",
+    "preview": "https://p.scdn.co/mp3-preview/b10e50d8e554221544424ba69f0e0e2a86af0494"
+  },
+  {
+    "id": "0FRPj8iZCDsnqX3hTfw2NN",
+    "title": "Överste Hathis Marsch",
+    "artist": "Arne Källerud",
+    "year": "1967",
+    "movie": "Djungelboken",
+    "preview": "https://p.scdn.co/mp3-preview/b2878eaec6430adef415cfd8b0a009378f701175"
+  },
+  {
+    "id": "2kPdaBc6GRh2SCO5yaIP37",
+    "title": "En Heffaklump Och Tessla",
+    "artist": "Chorus, Olli Markenros",
+    "year": "1968",
+    "movie": "Nalle Puh och den stormiga dagen",
+    "preview": "https://p.scdn.co/mp3-preview/5dadfe1bfbad79247a662b50a39b89067fe315d8"
+  },
+  {
+    "id": "2YHamy0EBE4aCGiwDWPTKH",
+    "title": "Higitus Figitus",
+    "artist": "Lars Ekborg",
+    "year": "1963",
+    "movie": "Svärdet i stenen",
+    "preview": "https://p.scdn.co/mp3-preview/38d8a43c1b45e6dcf031435b67c7226091763d04"
+  },
+  {
+    "id": "1YJn1Qp2EfJp5E2TgxUwK3",
+    "title": "Hela Min Värld",
+    "artist": "Sissel",
+    "year": "1989",
+    "movie": "Den lilla sjöjungfrun",
+    "preview": "https://p.scdn.co/mp3-preview/41eb8836a2ba6fbd680201fe07577f9cb67828e7"
+  },
+  {
+    "id": "5UGkxOebtTrvis0hJMx3qe",
+    "title": "Ta en Kyss",
+    "artist": "Per Myrberg",
+    "year": "1989",
+    "movie": "Den lilla sjöjungfrun",
+    "preview": "https://p.scdn.co/mp3-preview/e371c17cd2a58886c87e5246fed6b2deac959dd6"
+  },
+  {
+    "id": "46L8ipuZiMki8KIm9wwaCs",
+    "title": "Hej-hå",
+    "artist": "Hans Lindgren, John Harryson, Olof Thunberg, Mille Schmidt, Bert-Åke Varg, Stig Grybe",
+    "year": "1937",
+    "movie": "Snövit och de sju dvärgarna",
+    "preview": "https://p.scdn.co/mp3-preview/4fe5d98a487e06bcbd4e4b848d8e1f7262020aed"
+  },
+  {
+    "id": "1uX9gcrXCJmtgzgUXSf8KD",
+    "title": "En Dag Är Prinsen Här",
+    "artist": "Anna-Lotta Larsson",
+    "year": "1937",
+    "movie": "Snövit och de sju dvärgarna",
+    "preview": "https://p.scdn.co/mp3-preview/7fd1250f4c2a036ec5ec4c3d89430630cc389bc9"
+  },
+  {
+    "id": "5aaUXcrsXI477I93yBE8lu",
+    "title": "You've Got a Friend in Me",
+    "artist": "Randy Newman",
+    "year": "1995",
+    "movie": "Toy Story",
+    "preview": "https://p.scdn.co/mp3-preview/8314464c4cb4fa0425b6fe022a72953e4bc1689b"
+  },
+  {
+    "id": "7iocNjLrxPHLl8njgRlv5U",
+    "title": "Married Life",
+    "artist": "Michael Giacchino",
+    "year": "2009",
+    "movie": "Upp",
+    "preview": "https://p.scdn.co/mp3-preview/e599c56585d8c4ee722d50b10a6d98840ca2deb2"
+  },
+  {
+    "id": "1fb6MBRagJq42pzMMFYhHf",
+    "title": "When You Wish Upon A Star",
+    "artist": "Cynthia Erivo",
+    "year": "2022",
+    "movie": "Pinocchio",
+    "preview": "https://p.scdn.co/mp3-preview/037bf190a8e453aaa89bed374d55d611c7a1593f"
+  },
+  {
+    "id": "5coZgMb9D2sypM21bwEOAq",
+    "title": "Hawaiian Roller Coaster Ride",
+    "artist": "Iam Tongi, Kamehameha Schools Children's Chorus, Disney",
+    "year": "2025",
+    "movie": "Lilo & Stitch",
+    "preview": "https://p.scdn.co/mp3-preview/37b2abef79bd95bad761a4890083a053f0e92007"
+  },
+  {
+    "id": "72N0Zr8aSwY9Is3N0ITLCS",
+    "title": "Nånting som inte fanns förut",
+    "artist": "Sofia Källgren, Tommy Körberg",
+    "year": "1991",
+    "movie": "Skönheten och odjuret",
+    "preview": "https://p.scdn.co/mp3-preview/9df470d2cee92c4cf12f82601df726ef995e45d5"
+  },
+  {
+    "id": "4DmjH02SMEc5Ge3O1yWHvB",
+    "title": "Frusen Själ",
+    "artist": "One Voice",
+    "year": "2013",
+    "movie": "Frost",
+    "preview": "https://p.scdn.co/mp3-preview/3553f0295c3cb6a406b10be105e188d9cfd3b64e"
+  },
+  {
+    "id": "1srMlzGV9Zjdvhfiv53m3b",
+    "title": "För första gången nånsin",
+    "artist": "Annika Herlitz, Mimmi Sandén",
+    "year": "2013",
+    "movie": "Frost",
+    "preview": "https://p.scdn.co/mp3-preview/c68dd8e007c02cb64ec2bae10e0c99b5d6b15f59"
+  },
+  {
+    "id": "5V2oYvfPrbIFeRRFs3qFQN",
+    "title": "Slå Dig Fri",
+    "artist": "Annika Herlitz",
+    "year": "2013",
+    "movie": "Frost",
+    "preview": "https://p.scdn.co/mp3-preview/8e32c4fe95c88dfc385d132b194203373bf10dc2"
+  },
+  {
+    "id": "0mis52cth8LAEeZeFlLHhO",
+    "title": "Mitt Paradis På Jorden",
+    "artist": "Jill Johnson",
+    "year": "2004",
+    "movie": "Kogänget",
+    "preview": "https://p.scdn.co/mp3-preview/bd3538a3f287e747fefbc23af34a4a7e31c17017"
+  },
+  {
+    "id": "472LcxGkAze3WliOr1NEER",
+    "title": "Inte jag…",
+    "artist": "Myrra Malmberg, Gladys Del Pilar, Sharon Dyall, Anki Albertsson, Sussie Eriksson, Vivian Cardinal",
+    "year": "1997",
+    "movie": "Herkules",
+    "preview": "https://p.scdn.co/mp3-preview/bcf6238b4434d78f478a38b51ef6acf4cddb933c"
+  },
+  {
+    "id": "6D9kWZbY9ziwfed7RTDvkZ",
+    "title": "Floden har sin egen väg",
+    "artist": "Heléne Lundström",
+    "year": "1995",
+    "movie": "Pocahontas",
+    "preview": "https://p.scdn.co/mp3-preview/089ba9dca1ab12af04873b9704192468cedd9512"
+  },
+  {
+    "id": "39uxwpWA5JlRhOziaO39Mc",
+    "title": "Oh-De-Lally",
+    "artist": "Rolf Bengtsson",
+    "year": "1973",
+    "movie": "Robin Hood",
+    "preview": "https://p.scdn.co/mp3-preview/7dd5771f1cf7d6ca98d76004eeaff65fcc432da9"
+  },
+  {
+    "id": "351eoYPuGbmO2yZ3iD9rvw",
+    "title": "Bibbidi-bobbidi-boo",
+    "artist": "Ensemble - Askungen",
+    "year": "1950",
+    "movie": "Askungen",
+    "preview": "https://p.scdn.co/mp3-preview/171a613bc4edc411d1357f20809b5b81811dfd7f"
+  },
+  {
+    "id": "0NvKhJli3eeQc5UY9zzgrb",
+    "title": "Lillungen Min",
+    "artist": "Margareta Nilsson, Kör - Dumbo",
+    "year": "1941",
+    "movie": "Dumbo",
+    "preview": "https://p.scdn.co/mp3-preview/ebe98c4e4532531e1cc9fdb3c6e33cd535dca620"
+  },
+  {
+    "id": "78xJffKlf1xy6citMBYRkm",
+    "title": "Nå’t Märkligt",
+    "artist": "Mikael Roupé",
+    "year": "1995",
+    "movie": "Toy Story",
+    "preview": "https://p.scdn.co/mp3-preview/22b4da41ac34df00b98f5d83cdc8b43dc4ebe556"
+  },
+  {
+    "id": "2IirvkrPulkVbaA7rTWZSm",
+    "title": "Jag Kan Klara Av Det",
+    "artist": "Stefan Nykvist",
+    "year": "1997",
+    "movie": "Herkules",
+    "preview": "https://p.scdn.co/mp3-preview/c3b5a75ae9da77dbc6ccc1cc8f238bb90223f5af"
+  },
+  {
+    "id": "0MIZff941ZJId8bVrqoEDH",
+    "title": "Kärlek",
+    "artist": "Elisabeth Melander",
+    "year": "1973",
+    "movie": "Robin Hood",
+    "preview": "https://p.scdn.co/mp3-preview/8a2166f2ac4af1bd2e95c35cfcfa67bfbdc7586c"
+  },
+  {
+    "id": "7aLcXnlTlUPjLYjwGPCOVZ",
+    "title": "En Sån Som Du",
+    "artist": "Siw Malmkvist, Lars Kronér, Peter Flack",
+    "year": "1996",
+    "movie": "Ringaren i Notre Dame",
+    "preview": "https://p.scdn.co/mp3-preview/e4a55fcb56e97620532456e196e68afeed3b8ddd"
+  },
+  {
+    "id": "1FMb7J9SwYig00he6EAeMH",
+    "title": "Jag Undrar",
+    "artist": "Birgitta Larsson",
+    "year": "1959",
+    "movie": "Törnrosa",
+    "preview": "https://p.scdn.co/mp3-preview/49615f7f8744f0e6456f669b3892e6f37667726a"
+  },
+  {
+    "id": "2J4rvAni1WfMdapftaAKwD",
+    "title": "Jag Önskar",
+    "artist": "Anna-Lotta Larsson, Bruno Wintzell",
+    "year": "1937",
+    "movie": "Snövit och de sju dvärgarna",
+    "preview": "https://p.scdn.co/mp3-preview/4d8b12cf75da8bc0b925beb225e9580127f95dc7"
+  },
+  {
+    "id": "2W3AdNghj3HYekbLOOpcWU",
+    "title": "Ut i det fria",
+    "artist": "Hanna Hedlund, Sanna Martin",
+    "year": "2012",
+    "movie": "Modig",
+    "preview": "https://p.scdn.co/mp3-preview/65d0eeb14f83f0aeb9481a44c5a923e75d4db047"
+  },
+  {
+    "id": "6oym09j6BgACaHAj37BRd2",
+    "title": "DuckTales",
+    "artist": "Anna Engh",
+    "year": "2017",
+    "movie": "DuckTales",
+    "preview": "https://p.scdn.co/mp3-preview/9fa6ab875c2221e17a042a88f794fdaf446971ec"
+  },
+  {
+    "id": "4S1goceKpuYMzqFs3CIdis",
+    "title": "Flygplan",
+    "artist": "Anders Öjebo, Thomas Banestål",
+    "year": "2013",
+    "movie": "Flygplan",
+    "preview": "https://p.scdn.co/mp3-preview/cad5871e6c97197fb357f53438f6275e4984599a"
+  },
+  {
+    "id": "1ewAr8dc4SNb4kGTvkgcGB",
+    "title": "Stort spektakel",
+    "artist": "Mikael Grahn, Örebro Chamber Choir",
+    "year": "1996",
+    "movie": "Ringaren i Notre Dame",
+    "preview": "https://p.scdn.co/mp3-preview/25c645dde6e7967b1c9cfc02e366fc19a37f4d2c"
+  },
+  {
+    "id": "0iyGTQnrLziuf3cNfgNmmi",
+    "title": "Välkommen till New Orleans",
+    "artist": "Peter Getz",
+    "year": "2009",
+    "movie": "Prinsessan och grodan",
+    "preview": "https://p.scdn.co/mp3-preview/652b9b851609c1d600ff0030cb00fde2a6cb5ff7"
+  },
+  {
+    "id": "1dgXukkNrrZWzbzdrH8ah5",
+    "title": "Stjärnan ni ser är jag",
+    "artist": "Meta Roos",
+    "year": "1988",
+    "movie": "Oliver och gänget",
+    "preview": "https://p.scdn.co/mp3-preview/7ed308bab87d3cd675504649c197149c8b0b1695"
+  },
+  {
+    "id": "0YdTacJJ6GpInX7ESUUJud",
+    "title": "Han finns i dig",
+    "artist": "Per Ankarberg",
+    "year": "1998",
+    "movie": "Lejonkungen II – Simbas skatt",
+    "preview": "https://p.scdn.co/mp3-preview/da782f0cc6128005f757bf8c8f76e29059e9b448"
+  },
+  {
+    "id": "6RikL1FAFcdCXQv1r6qJFz",
+    "title": "Superhärlifraggellistighäxlikhalledosen",
+    "artist": "Myrra Malmberg, Stefan Frelander, Kör - Mary Poppins",
+    "year": "1964",
+    "movie": "Mary Poppins",
+    "preview": "https://p.scdn.co/mp3-preview/01c56ff98db8fca5c8d3548a061b783bce300fe2"
+  },
+  {
+    "id": "0YwaJzzhTd9olUeBBnzdcS",
+    "title": "Herr Valross och Herr Snickare",
+    "artist": "Anders Öjebo, Eric Donell",
+    "year": "1951",
+    "movie": "Alice i Underlandet",
+    "preview": "https://p.scdn.co/mp3-preview/ea30d312bcb00c91b69f6234020cd34a401afcc7"
+  },
+  {
+    "id": "5kWCV2shdskTdzkqTt9OKX",
+    "title": "Kuzcos sång",
+    "artist": "Tommy Nilsson",
+    "year": "2000",
+    "movie": "Kejsarens nya stil",
+    "preview": "https://p.scdn.co/mp3-preview/df4bfdebb53650b03d1e29094c0b98e0a1ee59c0"
+  },
+  {
+    "id": "1YbaFnkfGG6kafOIeYJcZ6",
+    "title": "När jag blir äldre",
+    "artist": "Nassim Al Fakir",
+    "year": "2019",
+    "movie": "Frost 2",
+    "preview": "https://p.scdn.co/mp3-preview/16b80304b47951198e0198951010990d8ef9e3fc"
+  },
+  {
+    "id": "1NS9L532L3N8wacDfRXINZ",
+    "title": "Vilken väg ska jag ta?",
+    "artist": "Sebastian Karlsson",
+    "year": "2019",
+    "movie": "Frost 2",
+    "preview": "https://p.scdn.co/mp3-preview/c578508cfdf8f778e421896aded1521d6e054c7c"
+  },
+  {
+    "id": "08QaHlMPWuO5PUxjl61bXn",
+    "title": "He's a Pirate",
+    "artist": "Klaus Badelt",
+    "year": "2003",
+    "movie": "Pirates of the Caribbean",
+    "preview": "https://p.scdn.co/mp3-preview/d12d9714a53b450eba3d0b6ed1de17aab1f82d75"
+  },
+  {
+    "id": "4cxrkRKtWfQbRtzJja42Fs",
+    "title": "Alla Snubbar Vill Ju Vara Katt",
+    "artist": "Per Myrberg, Leppe Sundevall, Margareta Sjödin",
+    "year": "1970",
+    "movie": "Aristocats",
+    "preview": "https://p.scdn.co/mp3-preview/42c15a3d92e096a79ece403ac68eed01048d9f0f"
+  },
+  {
+    "id": "2EgR60ydUqjo6kMZjH9tiM",
+    "title": "Jag glänser",
+    "artist": "Glenn Edell",
+    "year": "2016",
+    "movie": "Vaiana",
+    "preview": "https://p.scdn.co/mp3-preview/4fbc00dcb9366b215943eb48b82acaf821aa5c58"
+  },
+  {
+    "id": "7C9b875Ha4HkIonaA0TDDr",
+    "title": "Vi pratar inte om Bruno",
+    "artist": "Anna Sahlene, Camilo Ge Bresky, Hilda Henze, Tousin Chiza, Stran Cetin, Sandra Kassman, Encanto - Cast",
+    "year": "2021",
+    "movie": "Encanto",
+    "preview": "https://p.scdn.co/mp3-preview/85f8e73c5296e01cb8d7f0fb9a2ada7aa47863bf"
+  },
+  {
+    "id": "7v2U9e2QGmquKhY6XO6uWT",
+    "title": "Var Beredd",
+    "artist": "Kör, Rikard Wolff",
+    "year": "1994",
+    "movie": "Lejonkungen",
+    "preview": "https://p.scdn.co/mp3-preview/0e31b893758036a04043bfc7feb0a2a5af98965e"
+  },
+  {
+    "id": "2WZYnPGn2ORDOyTXnMoTjq",
+    "title": "En Spegelbild",
+    "artist": "Divina Sarkany",
+    "year": "1998",
+    "movie": "Mulan",
+    "preview": "https://p.scdn.co/mp3-preview/626cb19c74573527fa294a4a6b7aeb5cc0d76d1b"
+  },
+  {
+    "id": "2f2F4z8BOi15hum9aEVDUP",
+    "title": "Kiss the Girl",
+    "artist": "Daveed Diggs, Awkwafina, Jacob Tremblay, Ensemble - The Little Mermaid, Disney",
+    "year": "2023",
+    "movie": "Den lilla sjöjungfrun",
+    "preview": "https://p.scdn.co/mp3-preview/b0bf357fc5889d73a4c0042a629093ba29e0e95f"
+  }
+]

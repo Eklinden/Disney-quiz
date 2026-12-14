@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Disneymagi",
+    "slug": "disneymagi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "se.linus.disneymagi"
+    },
+    "android": {
+      "package": "se.linus.disneymagi",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Skanna QR-koden på dina musikkort.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ]
+    ],
+    "scheme": "se.linus.disneymagi"
+  }
+}
