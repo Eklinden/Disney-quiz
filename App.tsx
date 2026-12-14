@@ -140,6 +140,14 @@ function Scanner({ pick }: { pick: (i: number) => void }) {
   );
 }
 const trackUrl = (id: string) => "https://open.spotify.com/track/" + id;
+// iPadOS can report a desktop Mac user agent. Keep Android's working HTTPS links.
+const iosWeb =
+  Platform.OS === "web" &&
+  typeof navigator !== "undefined" &&
+  (/iPhone|iPad|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
+const webTrackLink = (id: string) =>
+  iosWeb ? "spotify:track:" + id : trackUrl(id);
 
 // Keep the round on this history entry if the browser opens Spotify in this tab.
 function returningRound() {
@@ -150,8 +158,10 @@ function returningRound() {
 async function openTrack(id: string) {
   if (Platform.OS === "web") {
     try {
-      window.history.replaceState({ ...window.history.state, quizTrack: id }, "");
-      window.location.assign(trackUrl(id));
+      if (!iosWeb) {
+        window.history.replaceState({ ...window.history.state, quizTrack: id }, "");
+      }
+      window.location.assign(webTrackLink(id));
     } catch {
       /* use the link below */
     }
@@ -312,8 +322,8 @@ function Player({ index, scan }: { index: number; scan: () => void }) {
         {!count &&
           (Platform.OS === "web" ? (
             <a
-              href={trackUrl(song.id)}
-              target="_blank"
+              href={webTrackLink(song.id)}
+              target={iosWeb ? "_self" : "_blank"}
               rel="noopener noreferrer"
               style={{
                 backgroundColor: gold,
