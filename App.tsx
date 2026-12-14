@@ -99,7 +99,17 @@ function Scanner({ pick }: { pick: (i: number) => void }) {
     </>
   );
 }
-const trackUri = (id: string) => "spotify:track:" + id;
+function trackUri(id: string) {
+  if (
+    Platform.OS === "web" &&
+    typeof navigator !== "undefined" &&
+    /Android/i.test(navigator.userAgent)
+  ) {
+    // Android restores the scheme to form spotify:track:<id>.
+    return `intent:track:${id}#Intent;scheme=spotify;package=com.spotify.music;end`;
+  }
+  return "spotify:track:" + id;
+}
 
 // Restore the round if the browser reloads after switching apps.
 function returningRound() {
