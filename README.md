@@ -1,5 +1,8 @@
 # Disneymagi
-Privat musikquiz för de 99 korten i Disney-Musik.pdf. Premiärår avser respektive film eller serie. Återkommande låtar kan ha samma kod.
+Musikquiz med 180 kort. Appen känner igen alla 99 ursprungliga QR-koder och 90 nya. Den uppdaterade kortleken utelämnar sju upprepningar och använder de svenska versionerna av två låtar som även finns på engelska. Premiärår avser respektive film eller serie.
+
+## Utskrift
+Välj 12 kort per ark (63 × 63 mm) eller 15 kort per ark (55 × 55 mm). Skriv ut dubbelsidigt på A4 i verklig storlek (100 %) och vänd längs långsidan. Skriv ut de två första sidorna som ett provark innan du skriver ut resten. Har du redan den gamla kortleken räcker det att skriva ut tillägget med 90 kort i samma storlek.
 
 ## Webb
 Dubbelklicka på Starta Web.cmd på den här datorn. På en ny dator med Node 24 kör du `npm ci` och `npm run web`. Använd localhost på datorn eller HTTPS på mobilen. Kameran behöver tillstånd i webbläsaren. QR-koderna avläses lokalt.
